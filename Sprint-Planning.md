@@ -18,6 +18,8 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 | Team Member  | Overall Task Desription  |  
 |---|---|
-| XXXXX  | Task Description  |   
-| XXXXX |  Task Description |  
-| XXXXX |  Task Description | 
+| Lucas  | Use Cases and supporting   |   
+|  Diaa |  Architecture, Navigation |  
+| Albert |  Product Backlog, Architecture, Data Model and Navigation|
+| Eslam|  Data Model and Navigation | 
+| Emilia |  Product Backlog, Data Model|
