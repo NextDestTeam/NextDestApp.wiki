@@ -2,9 +2,11 @@
 
 | Assistant  | Role  |  
 |---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
+| Diaa  | Developer  |   
+| Eslam |  Front-End Expert |  
+| Lucas |  Scrum Master |  
+| Emilia |  Back-End |  
+| Albert |  Web Services |  
 
 
 ## Spring Planing Overview
