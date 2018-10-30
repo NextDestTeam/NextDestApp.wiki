@@ -1,1 +1,0 @@
-![Databse model](https://imgur.com/a/n9wr8sB)
