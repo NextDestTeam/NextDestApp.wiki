@@ -10,6 +10,7 @@
 | Use Case Diagram |  Task Description |  Yes |
 | Overall Action 3 Title |  Task Description |  [Yes/No] |
 
+
 ## Burn-down Graph
 
 *Here we need an image reflecting the advances in the Burn-down graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
