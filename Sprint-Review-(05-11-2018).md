@@ -5,14 +5,16 @@
 | Action  | Brief Description  | Completed  
 |---|---|---|
 | Architecture Diagram  | To Design Project Architecture |   Yes |
-| Overall Action 2 Title |  Task Description |  [Yes/No] |
+| Data Model |  Task Description |  Yes |
+| Use Case Diagram |  Task Description |  Yes |
+| Use Case Diagram |  Task Description |  Yes |
 | Overall Action 3 Title |  Task Description |  [Yes/No] |
 
 ## Burn-down Graph
 
 *Here we need an image reflecting the advances in the Burn-down graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
-[IMAGE GOES HERE]
+![](https://i.imgur.com/ubva8oH.png)
 
 [DESCRIPTION GOES HERE]
 
@@ -30,6 +32,7 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Client Improvement  | Description |  
 |---|---|
-| Client Improvement Action 1 | Task Description  |  
-| Client Improvement Action 2  |  Task Description | 
-| Client Improvement Action 3  |  Task Description | 
+| Activity detail | User to View Activity Details  |  
+| Settings for Users | Add settings for the Users to select on Menu   |  
+| Preferences (Survey) |User Survey for users to get their preferences  | 
+| Location |  Get users current location through GPS |  
