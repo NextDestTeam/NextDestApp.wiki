@@ -24,20 +24,20 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 | XXXXX |  Task Description |  
 
 Android Part
-Implement Login on Android
-Add new fields on Register Screen
-Fix Popular Activity Screen
-Implement Popular Activity Screen
-Fix Search screen
-Implement Search Screen
-Create interactive profile setting screen
-Review all the screens for missing details
+ * Implement Login on Android
+ * Add new fields on Register Screen
+ * Fix Popular Activity Screen
+ * Implement Popular Activity Screen
+ * Fix Search screen
+ * Implement Search Screen
+ * Create interactive profile setting screen
+ * Review all the screens for missing details
 
 General Part
-Update Data Model to support user preferences
-Create Data Models Beans
-Create DAO
-Create Database scripts
+ * Update Data Model to support user preferences
+ * Create Data Models Beans
+ * Create DAO
+ * Create Database scripts
 
 Web Application Part
 * Create Login/Web
