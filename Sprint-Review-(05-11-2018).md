@@ -9,6 +9,16 @@
 | Use Case Diagram |  Task Description |  Yes |
 | Sprint Backlog|  Task Description |  Yes |
 | Product Backlog |  Task Description |  Yes |
+| Requirements Document | Write Functional and Technical Requirements Document |  Yes |
+| Mockup of Screens |  Paper mockups and Designs of prototypes of Screens |  Yes |
+| User Registration Screen |  Design User Registration Screen in Android|  Yes |
+| User Login Screen |  Design Login Registration Screen Android |  Yes |
+| Main Screen |  Design Main Screen in Android |  Yes |
+| Activity Search & List Screen |  Design  Activity Search & List Screen in Android |  Yes |
+| Activity Detail Screen | Design  Activity Detail Screen in Android |  Yes |
+| Add Activity Screen | Design  Add Activity Screen in Android |  Yes |
+| Edit Activity Screen | Design Edit Activity Screen in Android |  Yes |
+| Navigation | Navigation of Screens in Android | Yes |
 
 ## Burn-down Graph
 
@@ -36,3 +46,12 @@ For the conclusions we need to reflect improvement points reflected by our custo
 | Settings for Users | Add settings for the Users to select on Menu   |  
 | Preferences (Survey) |User Survey for users to get their preferences  | 
 | Location |  Get users current location through GPS |  
+
+Aitor's Recommendation
+|Recommendation| Description |
+|---|---|
+|Req 1| WebApp could useful for managing events|
+|Req 2| See in main page, highlighted events the App can offer.|
+|Req 3| The events are selected based on the current user location. Request for consent of recording their location.|
+|Req 4| User interest should be in a settings page.|
+|Req 5| Put activity details in user page.|
