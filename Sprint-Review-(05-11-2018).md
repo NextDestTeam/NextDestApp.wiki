@@ -8,7 +8,7 @@
 | Data Model |  Task Description |  Yes |
 | Use Case Diagram |  Task Description |  Yes |
 | Sprint Backlog|  Task Description |  Yes |
-| Product Backlog |  Task Description |  [Yes/No] |
+| Product Backlog |  Task Description |  Yes |
 
 ## Burn-down Graph
 
