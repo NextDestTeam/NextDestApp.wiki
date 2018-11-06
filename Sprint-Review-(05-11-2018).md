@@ -7,9 +7,8 @@
 | Architecture Diagram  | To Design Project Architecture |   Yes |
 | Data Model |  Task Description |  Yes |
 | Use Case Diagram |  Task Description |  Yes |
-| Use Case Diagram |  Task Description |  Yes |
-| Overall Action 3 Title |  Task Description |  [Yes/No] |
-
+| Sprint Backlog|  Task Description |  Yes |
+| Product Backlog |  Task Description |  [Yes/No] |
 
 ## Burn-down Graph
 
