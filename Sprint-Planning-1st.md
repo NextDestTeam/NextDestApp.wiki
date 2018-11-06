@@ -5,8 +5,8 @@
 | Diaa  | Front-End Developer  |   
 | Eslam |  Front-End Developer |  
 | Lucas |  Front-End Developer |  
-| Emilia |  Scrum Master, Front-End Developer |  
-| Albert |  Front-End Developer |  
+| Emilia |  Project Leader |  
+| Albert |  Scrum Master |  
 
 
 ## Spring Planing Overview
