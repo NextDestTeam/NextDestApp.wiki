@@ -26,7 +26,7 @@
 
 ![](https://i.imgur.com/ubva8oH.png)
 
-[Burn-down Graph]
+[As can be seen on the Graph, the Team has to do better in  working on Tasks and completing the tasks on time. Sometimes the problem was also due to tasks finished but not being marked off on time to the completed/Done status.]
 
 
 ## Brun-up (Velocity) Graph
@@ -34,7 +34,7 @@
 
 ![](https://i.imgur.com/ubva8oH.png)
 
-[Brun-up (Velocity) Graph]
+[The velocity graph shows that major improvements need to be from by the team and a lot of effort will be required as of the next coming sprint to ensure that all tasks are delivered on time. ]
 
 ## Client Improvements 
 
