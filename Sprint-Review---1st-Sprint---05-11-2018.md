@@ -48,10 +48,10 @@ For the conclusions we need to reflect improvement points reflected by our custo
 | Location |  Get users current location through GPS |  
 
 Aitor's Recommendation
-|Recommendation| Description |
+| Recommendation | Description |
 |---|---|
-|Req 1| WebApp could useful for managing events|
-|Req 2| See in main page, highlighted events the App can offer.|
-|Req 3| The events are selected based on the current user location. Request for consent of recording their location.|
-|Req 4| User interest should be in a settings page.|
-|Req 5| Put activity details in user page.|
+| Req 1 | WebApp could useful for managing events |
+| Req 2 | See in main page, highlighted events the App can offer. |
+| Req 3 | The events are selected based on the current user location. Request for consent of recording their location. |
+| Req 4 | User interest should be in a settings page. |
+| Req 5 | Put activity details in user page. |
