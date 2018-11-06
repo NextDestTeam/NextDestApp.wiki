@@ -26,7 +26,7 @@
 
 ![](https://i.imgur.com/ubva8oH.png)
 
-[DESCRIPTION GOES HERE]
+[Burn-down Graph]
 
 
 ## Brun-up (Velocity) Graph
@@ -34,7 +34,7 @@
 
 ![](https://i.imgur.com/ubva8oH.png)
 
-[DESCRIPTION GOES HERE]
+[Brun-up (Velocity) Graph]
 
 ## Client Improvements 
 
