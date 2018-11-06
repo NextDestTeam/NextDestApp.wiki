@@ -47,7 +47,8 @@ For the conclusions we need to reflect improvement points reflected by our custo
 | Preferences (Survey) |User Survey for users to get their preferences  | 
 | Location |  Get users current location through GPS |  
 
-Aitor's Recommendation
+
+## Aitor's Recommendation  
 | Recommendation | Description |
 |---|---|
 | Req 1 | WebApp could useful for managing events |
