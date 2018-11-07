@@ -15,7 +15,7 @@
 | Diaa  | Description of the identified issue in the team/management/development  |   
 | Eslam  |  Description of the identified issue in the team/management/development |  
 | Emilia|  Description of the identified issue in the team/management/development |
-| Lucas |  Description of the identified issue in the team/management/development |
+| Lucas |  We have centralized so much in case of to define ideas that were changing a long time. Also no one could work in some task since is not the bases defined. So the people felt a bit lost |
 | Albert |  Most Team members not knowing how to use Git/Github |
 
 ## Restrospective Actions
@@ -23,7 +23,7 @@
 | Action  | Description |  
 |---|---|
 | Action 1  | Team members to learn and familiarize themselves with Git/Github  |   
-| Action 2 |  Description of the action to overcome the identified issues  |  
+| Action 2 |  Create more specific tasks to and assigned since the beginning to each user. Also establish dues that the people may know if the are late or not.  |  
 | Action 3 |  Description of the action to overcome the identified issues  |
 
 ## Next Sprint Team Organization
