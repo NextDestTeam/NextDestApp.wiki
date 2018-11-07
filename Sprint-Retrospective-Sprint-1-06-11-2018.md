@@ -16,13 +16,13 @@
 | Eslam  |  Description of the identified issue in the team/management/development |  
 | Emilia|  Description of the identified issue in the team/management/development |
 | Lucas |  Description of the identified issue in the team/management/development |
-| Albert |  Description of the identified issue in the team/management/development |
+| Albert |  Most Team members not knowing how to use Git/Github |
 
 ## Restrospective Actions
 
 | Action  | Description |  
 |---|---|
-| Action 1  | Description of the action to overcome the identified issues  |   
+| Action 1  | Team members to learn and familiarize themselves with Git/Github  |   
 | Action 2 |  Description of the action to overcome the identified issues  |  
 | Action 3 |  Description of the action to overcome the identified issues  |
 
