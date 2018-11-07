@@ -13,7 +13,7 @@
 | Team Member  | Issue Found  |  
 |---|---|
 | Diaa  | we have focused on getting features of the application and implement Initial design in android    |   
-| Eslam  |  Description of the identified issue in the team/management/development |  
+| Eslam  |  we don't have enough experience in design and we don't have time to implement all mockup|  
 | Emilia|  Sometimes, difficult to all meetup, so we had meetings with some people not able to attend. And tasks could not be properly assigned to individuals and ended up with Tasks not being done. |
 | Lucas |  We have centralized so much in case of to define ideas that were changing a long time. Also no one could work in some task since is not the bases defined. So the people felt a bit lost |
 | Albert |  Most Team members not knowing how to use Git/Github |
