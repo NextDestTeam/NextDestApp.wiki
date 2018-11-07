@@ -34,7 +34,7 @@
 
 ![](https://i.imgur.com/ubva8oH.png)
 
-[The velocity graph shows that major improvements need to be from by the team and a lot of effort will be required as of the next coming sprint to ensure that all tasks are delivered on time. ]
+[The velocity graph shows does not look very pleasing and concludes that major improvements need to be made from the team and a lot of effort will be required as of the next coming sprint to ensure that all tasks are delivered on time. Although there was also the issue of completed tasks not closed on time when the task was completed. ]
 
 ## Client Improvements 
 
