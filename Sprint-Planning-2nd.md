@@ -22,12 +22,16 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 | Team Member  | Overall Task Desription  |  
 |---|---|
-| XXXXX  | Task Description  |   
-| XXXXX |  Task Description |  
-| XXXXX |  Task Description |  
+| Eslam  | Implement Login on Android,  Create interactive profile setting screen |   
+| Emilia | Review all the screens for missing details,Fix Search screen,Implement Search Screen |  
+| Diaa |  Add new fields on Register Screen,Implement Popular Activity Screen,Implement Popular Activity Screen |    
+| Lucas  |  Create Database scripts, Update Data Model to support user preferences, Register Screen/Web,Create DAO, Create Activity Search/Web|   
+| Albert | Create Data Models Beans, Create Login/Web, Create Home/Web, Create Activity Form/Web|  
+
+
 
 Android Part
- * Implement Login on Android
+ * 
  * Add new fields on Register Screen
  * Fix Popular Activity Screen
  * Implement Popular Activity Screen
