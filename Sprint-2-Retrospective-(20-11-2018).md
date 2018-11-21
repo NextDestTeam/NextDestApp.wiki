@@ -35,8 +35,11 @@
 | Assistant  | Role  |  
 |---|---|
 | Lucas  | Developer  |   
+| Emilia  | Developer  |   
+| Eslam  | Developer  |    
+| Diaa  | Developer  |   
 | XXXXX |  Front-End Expert |  
-| Albert |  Scrum Master |  
+| Albert |  Scrum Master / Developer |  
 
 
 - Web part
