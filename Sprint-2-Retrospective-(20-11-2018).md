@@ -2,13 +2,13 @@
 
 | Assistant  | Role  |  
 |---|---|
-| Lucas  | Developer  |   
+| Lucas  | Developer/Scrum master  |   
 | Albert  | Developer  |  
 | Emilia  | Developer  |   
 | Eslam  | Developer  |    
 | Diaa  | Developer  |   
 | any |  Front-End Expert |  
-| Lucas |  Scrum Master |  
+ 
 
 ## Retrospective Overview 
 
