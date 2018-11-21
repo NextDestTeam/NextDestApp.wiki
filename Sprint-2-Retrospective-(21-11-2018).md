@@ -79,6 +79,8 @@ Search activity
 Create user information edit
 	- User can change his own information like password, etc
 
+Localization services
+
 
 Android Part :
 1- complete implementation of the Navigation part (possibility to move from fragments to selected activity screen )
@@ -93,3 +95,5 @@ Android Part :
 - Change Design 
 - Link to log in as admin
 - Start with Database Implementation
+
+user can be able to change it's own settings
