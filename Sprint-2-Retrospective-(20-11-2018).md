@@ -24,7 +24,6 @@
 
 | Action  | Description |  
 |---|---|
-
 | Lucas  | Scrum master, database development, web project  |   
 | Albert |  DAOs classes |  
 | Diaa |  Popular activity screen and fixes on register screen |
