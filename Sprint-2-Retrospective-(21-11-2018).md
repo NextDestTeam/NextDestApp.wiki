@@ -85,3 +85,11 @@ Android Part :
 2- implement search option in the popular activity screen .
 3- implement RatingBar for the fragments.
 4- implement the location to appear  with details of selected activity
+
+- Implement Functionality on Search screen
+- Implement Comments section
+- Implement User Profile
+- User login
+- Change Design 
+- Link to log in as admin
+- Start with Database Implementation
