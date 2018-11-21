@@ -78,3 +78,10 @@ Search activity
 
 Create user information edit
 	- User can change his own information like password, etc
+
+
+Android Part :
+1- complete implementation of the Navigation part (possibility to move from fragments to selected activity screen )
+2- implement search option in the popular activity screen .
+3- implement RatingBar for the fragments.
+4- implement the location to appear  with details of selected activity
