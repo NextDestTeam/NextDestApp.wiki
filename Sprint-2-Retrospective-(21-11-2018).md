@@ -83,10 +83,10 @@ Localization services
 
 
 Android Part :
-1- complete implementation of the Navigation part (possibility to move from fragments to selected activity screen )
-2- implement search option in the popular activity screen .
-3- implement RatingBar for the fragments.
-4- implement the location to appear  with details of selected activity
+- Complete implementation of the Navigation part (possibility to move from fragments to selected activity screen )
+- Implement search option in the popular activity screen .
+- Implement RatingBar for the fragments.
+- Implement the location to appear  with details of selected activity
 
 - Implement Functionality on Search screen
 - Implement Comments section
@@ -95,5 +95,4 @@ Android Part :
 - Change Design 
 - Link to log in as admin
 - Start with Database Implementation
-
-user can be able to change it's own settings
+- User can be able to change it's own settings
