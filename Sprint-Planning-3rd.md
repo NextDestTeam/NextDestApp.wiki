@@ -13,9 +13,10 @@
 ## Spring Planing Overview
 
 *Here you need to include a picture of the Spring Planning in the model Kanban*
--Android App:
+
+- Android App:
 ![](https://i.imgur.com/SYQUWZ4.png)
--Web Part:
+- Web Part:
 ![](https://i.imgur.com/yU4xvBL.png)
 ![](https://i.imgur.com/pMcxKM5.png)
 ![](https://i.imgur.com/Osat0J3.png)
