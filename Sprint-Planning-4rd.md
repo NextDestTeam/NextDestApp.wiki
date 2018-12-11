@@ -14,11 +14,10 @@
 *Here you need to include a picture of the Spring Planning in the model Kanban*
 
 
-![](https://i.imgur.com/a/zOTsaI8.png)
 
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
-
+![](https://imgur.com/a/LX95JWr.png)
 | Team Member  | Overall Task Desription  |  
 |---|---|
 | Emilia  | Task Description  |   
