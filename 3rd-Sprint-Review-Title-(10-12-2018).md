@@ -45,7 +45,7 @@
 ![](https://i.imgur.com/KAsNQat.png)
 
 * API:
-![]((https://i.imgur.com/pX0dRen.png)
+![](https://i.imgur.com/pX0dRen.png)
 
 This time on the android part we improve the work loadout and for the web part we didn't close all the most important issues because of a problem that some members had with the web project.
 
