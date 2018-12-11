@@ -1,4 +1,4 @@
-# 3rd Sprint Review Title (10-12-2018)
+# 3rd Sprint Review (10-12-2018)
 
 ## Work Scheduled/Performed
 
