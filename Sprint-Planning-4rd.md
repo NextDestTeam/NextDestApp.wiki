@@ -13,7 +13,7 @@
 
 *Here you need to include a picture of the Spring Planning in the model Kanban*
 
-#![](https://i.imgur.com/a/jYDkvKL.jpg)
+# ![](https://i.imgur.com/a/jYDkvKL.jpg)
 
 
 
