@@ -1,4 +1,4 @@
-![](![](https://imgur.com/a/jYDkvKL.png))# Sprint Planning 4rd (11-12-2018)
+# Sprint Planning 4rd (11-12-2018)
 
 | Assistant  | Role  |  
 |---|---|
@@ -15,7 +15,8 @@
 ![](https://ibb.co/6ykmYPx.png)
 ![](https://i.imgur.com/a/awYQhFy.png)
 
-![](https://i.imgur.com/a/jYDkvKL.png)
+![](https://i.imgur.com/kgHuOgC.png)
+![](https://i.imgur.com/jYDkvKL.png)
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
 
 | Team Member  | Overall Task Desription  |  
