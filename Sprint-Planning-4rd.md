@@ -1,4 +1,4 @@
-# Sprint Planning 4rd (11-12-2018)
+![](![](https://imgur.com/a/jYDkvKL.png))# Sprint Planning 4rd (11-12-2018)
 
 | Assistant  | Role  |  
 |---|---|
