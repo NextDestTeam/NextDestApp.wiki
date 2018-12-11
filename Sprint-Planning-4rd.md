@@ -12,7 +12,7 @@
 ## Spring Planing Overview
 
 *Here you need to include a picture of the Spring Planning in the model Kanban*
-![](https://ibb.co/6ykmYPx)
+![](https://ibb.co/6ykmYPx.png)
 ![](https://i.imgur.com/a/awYQhFy.png)
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
 
