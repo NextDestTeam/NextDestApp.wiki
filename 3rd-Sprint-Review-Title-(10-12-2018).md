@@ -52,12 +52,19 @@ This time on the android part we improve the work loadout and for the web part w
 ## Brun-up (Velocity) Graph
 *Here we need an image reflecting the advances in the Burn-up graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
-* Andoid part
+* Andoid part: 
+
 ![](https://i.imgur.com/NriUH13.png)
-* Web part
+
+* Web part: 
+
 ![](https://i.imgur.com/Oeqox27.png)
-* API
+
+* API: 
+
 ![](https://i.imgur.com/eNYBCFA.png)
+
+
 ## Client Improvements 
 
 For the conclusions we need to reflect improvement points reflected by our customer. 
