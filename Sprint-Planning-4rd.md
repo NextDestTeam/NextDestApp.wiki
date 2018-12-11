@@ -15,7 +15,7 @@
 ![](https://ibb.co/6ykmYPx.png)
 ![](https://i.imgur.com/a/awYQhFy.png)
 
-![](https://i.imgur.com/a/3bZa7hy.jpeg)
+![](https://i.imgur.com/a/jYDkvKL.png)
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
 
 | Team Member  | Overall Task Desription  |  
