@@ -12,13 +12,10 @@
 ## Spring Planing Overview
 
 *Here you need to include a picture of the Spring Planning in the model Kanban*
-
-![](https://i.imgur.com/WHZ4Pps.png)
-
-
+![](https://imgur.com/a/wtz3Jpk.png)
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
-![](https://imgur.com/a/LX95JWr.png)
+
 | Team Member  | Overall Task Desription  |  
 |---|---|
 | Emilia  | Task Description  |   
