@@ -10,7 +10,7 @@
 
 
 ## Spring Planing Overview
-
+![](https://i.imgur.com/sSwEwlq.png)
 *Here you need to include a picture of the Spring Planning in the model Kanban*
 ## Android part 
 ![](https://i.imgur.com/KC6CbRE.png)
