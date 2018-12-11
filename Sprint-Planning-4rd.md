@@ -13,8 +13,8 @@
 
 *Here you need to include a picture of the Spring Planning in the model Kanban*
 
-![](https://i.imgur.com/a/jYDkvKL.jpg)
-# ![](https://i.imgur.com/kgHuOgC.png)
+#![](https://i.imgur.com/a/jYDkvKL.jpg)
+
 
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
