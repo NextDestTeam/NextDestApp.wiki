@@ -15,7 +15,7 @@
 
 ![](https://imgur.com/a/jYDkvKL.jpg)
 
-![](https://i.imgur.com/kgHuOgC.png)
+
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
 
