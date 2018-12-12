@@ -23,8 +23,8 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 | Team Member  | Overall Task Desription  |  
 |---|---|
-| Emilia  | Task Description  |   
-| Albert |  Task Description |  
-| Lucas |  Task Description |  
-| Eslam |  Task Description   | 
-| Diaa |  Task Description  | 
+| Emilia  | create local database and fix prevues bugs   |   
+| Albert |  service to update local Database , service between database and application |  
+| Lucas |  working to complete web tasks  |  
+| Eslam |  create local data base and fix prevues bugs   | 
+| Diaa |  implement filters search - fix bugs   | 
